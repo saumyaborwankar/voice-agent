@@ -1,0 +1,63 @@
+# OS / Editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.swn
+*~
+
+extra/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.vercel
+.next
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.egg-info/
+.env/
+.venv/
+venv/
+
+# Env files anywhere (your pattern was close but not complete)
+**/.env
+**/.env.*
+*.local
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# Cache / temp
+.cache/
+.tmp/
+coverage/
+*.pid
+
+# Docker
+docker-compose.override.yml
+**/docker-data/
+
+# Secrets
+secrets.*
+*.pem
+*.key
+*.crt
+
+# Misc/framework specific
+.idea/
+.vscode/
+.sublime-project
+.sublime-workspace
